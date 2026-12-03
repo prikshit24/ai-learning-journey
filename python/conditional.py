@@ -132,8 +132,11 @@ match y:
     case "/":
         result = x / z
     case _:
-        result = "Unknown"
+        result = None
 
-print(f"{result:.1f}")
+if result is None:
+    print("Unknown operator")
+else:
+    print(f"{result:.1f}")
 
 
